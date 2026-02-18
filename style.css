@@ -1,0 +1,120 @@
+/* --- Global Reset & Theme --- */
+body {
+    background-color: #0d1117; /* Dark GitHub Theme */
+    color: #e6edf3;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.game-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+/* --- Score Board --- */
+#scoreContainer {
+    background: #161b22;
+    padding: 10px 30px;
+    border-radius: 12px;
+    border: 1px solid #30363d;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.scoreBoard {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #58a6ff; /* GitHub Blue */
+}
+
+/* --- Game Grid --- */
+#gameContainer {
+    width: 400px;
+    height: 400px;
+    background-color: #010409;
+    border: 2px solid #30363d;
+    display: flex;
+    flex-wrap: wrap;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(88, 166, 255, 0.1);
+}
+
+/* Individual Pixels */
+.gameBoardPixel {
+    width: 10px;  /* 400px / 40 columns = 10px */
+    height: 10px;
+    border-radius: 2px;
+}
+
+/* Snake & Food Styles */
+.snakeBodyPixel {
+    background-color: #2ea043; /* Success Green */
+    box-shadow: 0 0 5px #2ea043;
+}
+
+.food {
+    background-color: #f85149; /* Error Red */
+    border-radius: 50%;
+    transform: scale(0.8);
+}
+
+/* --- Mobile Controls --- */
+#onScreenControllers {
+    display: none; /* Hidden on Desktop */
+    gap: 15px;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.vertical-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.control-btn {
+    background: #21262d;
+    border: 1px solid #30363d;
+    font-size: 1.5rem;
+    padding: 15px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.control-btn:active {
+    background: #30363d;
+}
+
+/* --- Responsive Design --- */
+@media only screen and (max-width: 600px) {
+    #gameContainer {
+        width: 90vw;
+        height: 90vw;
+    }
+    
+    .gameBoardPixel {
+        width: 2.5%; /* 100% / 40 = 2.5% */
+        height: 2.5%;
+    }
+
+    #onScreenControllers {
+        display: flex;
+    }
+}
+
+.developerDetails {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #8b949e;
+}
+
+.developerDetails a {
+    color: #58a6ff;
+    text-decoration: none;
+}
